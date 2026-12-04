@@ -8,8 +8,10 @@
 
 ## 观看 / 下载成片
 
-- 成片文件：[`柯莱特-企业宣传样片-30s.mp4`](./柯莱特-企业宣传样片-30s.mp4)
-- 发布页（可直接下载）：见本仓 Releases
+- 仓库：https://github.com/DcLucky000/kelaite-enterprise-promo-30s
+- 直接下载（Release）：https://github.com/DcLucky000/kelaite-enterprise-promo-30s/releases/download/v1.0.0/kelaite-promo-30s.mp4
+- 发布页：https://github.com/DcLucky000/kelaite-enterprise-promo-30s/releases/tag/v1.0.0
+- 仓内文件：[`柯莱特-企业宣传样片-30s.mp4`](./柯莱特-企业宣传样片-30s.mp4)
 
 规格：1920×1080，16:9，24 fps，H.264 + AAC，时长 30.00 秒，有旁白与中文字幕/片显。
 
