@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  html,body { margin:0; padding:0; width:1920px; height:1080px; overflow:hidden; }
+  body {
+    font-family: "Noto Sans CJK SC", "Source Sans Pro", sans-serif;
+    background: #F4F6F9;
+    color: #283041;
+  }
+  .page { width:1920px; height:1080px; position:relative; box-sizing:border-box; padding: 96px 140px 80px 140px; }
+  .kicker {
+    font-size: 24px; font-weight: 500; color: #004EA2;
+    letter-spacing: 0.28em; margin: 0 0 16px 0;
+  }
+  .title {
+    font-size: 52px; font-weight: 700; color: #283041;
+    letter-spacing: 0.08em; margin: 0 0 12px 0;
+  }
+  .lead {
+    font-size: 26px; font-weight: 400; color: #6B7688;
+    letter-spacing: 0.08em; margin: 0 0 56px 0;
+  }
+  .accent { width: 72px; height: 6px; background:#EE7800; border-radius:2px; margin: 0 0 56px 0; display:none; }
+  .steps { display:flex; gap: 28px; align-items:stretch; margin-bottom: 64px; }
+  .step {
+    flex:1; background:#FFFFFF; border-radius: 8px;
+    box-shadow: 0 8px 28px rgba(40,48,65,0.06);
+    padding: 36px 32px 32px 32px;
+    border-top: 6px solid #004EA2;
+    position: relative;
+  }
+  .step:nth-child(2) { border-top-color: #004EA2; }
+  .step:nth-child(3) { border-top-color: #005DA9; }
+  .step:nth-child(4) { border-top-color: #EE7800; }
+  .num {
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 18px; font-weight: 600; color: #EE7800;
+    letter-spacing: 0.16em; margin: 0 0 16px 0;
+  }
+  .step h2 {
+    font-size: 36px; font-weight: 700; color: #004EA2;
+    margin: 0 0 14px 0; letter-spacing: 0.12em;
+  }
+  .step p {
+    font-size: 22px; font-weight: 400; color: #6B7688;
+    margin: 0; line-height: 1.55; letter-spacing: 0.04em;
+  }
+  .arrow {
+    position:absolute; right: -22px; top: 50%; transform: translateY(-50%);
+    width: 16px; height: 16px;
+    border-top: 3px solid #C8D3E3; border-right: 3px solid #C8D3E3;
+    transform: translateY(-50%) rotate(45deg);
+    z-index: 2;
+  }
+  .step:last-child .arrow { display:none; }
+  .domains-label {
+    font-size: 22px; color: #6B7688; letter-spacing: 0.18em;
+    margin: 0 0 22px 0; font-weight: 500;
+  }
+  .domains { display:flex; gap: 20px; }
+  .chip {
+    flex:1; background:#FFFFFF; border: 1px solid #E1E6EE;
+    border-radius: 6px; text-align:center;
+    padding: 22px 10px; font-size: 28px; font-weight: 700;
+    color: #283041; letter-spacing: 0.18em;
+  }
+  .chip span {
+    display:block; margin-top: 8px;
+    font-size: 16px; font-weight: 400; color: #6B7688;
+    letter-spacing: 0.12em;
+  }
+  .foot {
+    position:absolute; left:140px; right:140px; bottom: 56px;
+    display:flex; justify-content:center; align-items:center;
+    color:#004EA2; font-size: 24px; letter-spacing: 0.22em; font-weight: 600;
+  }
+  .foot .slogan-line { color:#004EA2; }
+</style>
+</head>
+<body>
+  <div class="page">
+    <p class="kicker">METHOD</p>
+    <p class="title">把数字化落到用得上的方法里</p>
+    <p class="lead">从应用到数据，从实施到运维</p>
+    <div class="steps">
+      <div class="step"><div class="num">01</div><h2>应用</h2><p>把系统接到实际业务里</p><div class="arrow"></div></div>
+      <div class="step"><div class="num">02</div><h2>数据</h2><p>让关键信息流转起来</p><div class="arrow"></div></div>
+      <div class="step"><div class="num">03</div><h2>实施</h2><p>按需求把方案落地</p><div class="arrow"></div></div>
+      <div class="step"><div class="num">04</div><h2>运维</h2><p>上线之后持续守住运转</p></div>
+    </div>
+    <p class="domains-label">落地的地方</p>
+    <div class="domains">
+      <div class="chip">生产<span>车间与制造现场</span></div>
+      <div class="chip">财务<span>核算与经营管理</span></div>
+      <div class="chip">物流<span>仓储与配送环节</span></div>
+      <div class="chip">客户服务<span>对客响应与协同</span></div>
+    </div>
+    <div class="foot">
+      <div class="slogan-line">按需交付　·　以客户为中心</div>
+    </div>
+  </div>
+</body>
+</html>
